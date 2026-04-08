@@ -1,0 +1,5 @@
+{
+  "name": "app",
+  "description": "Upload invoices \u0026 documents to extract structured data and generate data entry workflow with applechAI.com API.",
+  "requestFramePermissions": []
+}
