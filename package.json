@@ -11,6 +11,7 @@
     "lint": "tsc --noEmit"
   },
   "dependencies": {
+    "@netlify/functions": "^5.1.5",
     "@openrouter/sdk": "^0.11.2",
     "@tailwindcss/vite": "^4.1.14",
     "@types/adm-zip": "^0.5.8",
