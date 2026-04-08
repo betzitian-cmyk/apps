@@ -1,10 +1,10 @@
-# fly.toml app configuration file generated for apps1 on 2026-04-08T23:36:36Z
+# fly.toml app configuration file generated for apps-dev on 2026-04-08T23:42:15Z
 #
 # See https://fly.io/docs/reference/configuration/ for information about how to use this file.
 #
 
-app = 'apps1'
-primary_region = 'iad'
+app = 'apps-dev'
+primary_region = 'ams'
 
 [build]
 
@@ -20,4 +20,4 @@ primary_region = 'iad'
   memory = '1gb'
   cpu_kind = 'shared'
   cpus = 1
-  memory_mb = 1024
+  memory_mb = 256
